@@ -1,7 +1,7 @@
 # Privacy Policy — Passport
 
 **Effective date:** June 3, 2026
-**Last updated:** October 15, 2026
+**Last updated:** October 18, 2026
 **Contact:** [wyattflew@yahoo.com](mailto:wyattflew@yahoo.com)
 
 ---
@@ -50,7 +50,7 @@ The endpoint never sees your private key.
 
 ## Revocation
 
-When you revoke a passport, its token ID is added to a revocation list so verification fails. The list contains only token IDs and no personal information.
+When you revoke a passport, your device sends a revocation request to the verification endpoint. The request is signed with that passport's key and contains the passport's token ID, its public key, and its expiry date. The endpoint adds the token ID and the public key's thumbprint to a revocation list so verification fails, and removes the entry after the passport would have expired anyway. The list contains no personal information.
 
 ---
 
