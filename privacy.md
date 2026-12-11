@@ -81,3 +81,11 @@ If this policy changes materially, the dates above will be updated and the new v
 ## Contact
 
 Questions: [wyattflew@yahoo.com](mailto:wyattflew@yahoo.com)
+
+## Android
+
+The Android version stores passports, activity and settings in app-private storage on the device. Each passport's signing key is created in the Android Keystore (in the StrongBox security chip when the device has one) and cannot be exported. Before a key is used, the app asks for your fingerprint, face or screen lock if one is set.
+
+When you revoke a passport, check live activity or answer approvals, the app contacts the same Passport verification service as the iPhone app, over HTTPS, sending only what that feature needs (the passport ID, and your answer for approvals). The Android app does not use push notifications yet; you check for pending approvals in the app.
+
+Passport Pro is sold through Google Play Billing; the app learns only whether your subscription is active. The rating prompt is Google Play's in-app review prompt. Android may back up app data to your Google account if device backup is on, but signing keys never leave the Keystore.
