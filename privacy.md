@@ -8,7 +8,7 @@
 
 ## Summary
 
-Passport has no accounts, no analytics and no advertising, and your private keys never leave your device. The Passport service stores a small amount of data so that revocation, live activity and approvals can work. All of it is listed below.
+Passport has no accounts, no analytics and no advertising, and your private keys never leave your device. The Passport service stores a small amount of data so that revocation, live activity, approvals and Sign in with Passport can work. All of it is listed below.
 
 ---
 
@@ -25,6 +25,9 @@ The Passport service stores only the following, and only when the feature is use
 | Your owner key's thumbprint and the time | You use the kill switch ("Stop all agents") | Until one year and a day later, when every token it covers has expired |
 | A push notification token for your device, linked to a key thumbprint (your owner key, or a passport's own key for passports made before version 1.8) | You turn on "Ask me before risky calls" | Until you turn it off, or Apple reports the token as no longer valid |
 | An approval request: agent name, tool name, and a short summary of the call written by the server | A server asks for your approval of a call | The request itself lasts at most 5 minutes; the record is kept with your decision |
+| A sign-in request: the name of the app asking (such as Claude or Cursor), the address its sign-in returns to, the server it wants to use and the permissions it asks for | An app asks you to sign in with Passport | The request lasts 10 minutes; the record is deleted within 25 minutes |
+| The passport you approve for that app | You approve a sign-in request | Until the app collects it, usually within seconds. If it never does, it is wiped within 6 minutes |
+| An app's name and the addresses its sign-ins return to | An app registers to use Sign in with Passport | Kept so the app doesn't have to register again. It describes the app, not you |
 
 Tool arguments and results are never sent as activity. An approval summary may contain the call's arguments, because its purpose is to show you what you are approving; the server operator controls that text.
 
