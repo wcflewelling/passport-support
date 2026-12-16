@@ -1,7 +1,7 @@
 # Privacy Policy — Passport
 
 **Effective date:** June 3, 2026
-**Last updated:** December 13, 2026
+**Last updated:** December 15, 2026
 **Contact:** [wyattflew@yahoo.com](mailto:wyattflew@yahoo.com)
 
 ---
