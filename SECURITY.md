@@ -12,7 +12,7 @@ Include what you found, the steps to reproduce it, and what an attacker could do
 
 - The Redwax app for iOS and macOS
 - The Redwax service at `passport-verify.passport-app.workers.dev` (verify, revoke, activity, approvals)
-- The `agent-passport-verify` npm package and the server it scaffolds
+- The `redwax-verify` npm package (formerly `agent-passport-verify`) and the server it scaffolds
 
 ## What to expect
 
