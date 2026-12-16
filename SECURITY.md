@@ -1,6 +1,6 @@
 # Security policy
 
-Thank you for helping keep Passport and the people who use it safe.
+Thank you for helping keep Redwax and the people who use it safe.
 
 ## Report a vulnerability privately
 
@@ -10,8 +10,8 @@ Include what you found, the steps to reproduce it, and what an attacker could do
 
 ## What's in scope
 
-- The Passport app for iOS and macOS
-- The Passport service at `passport-verify.passport-app.workers.dev` (verify, revoke, activity, approvals)
+- The Redwax app for iOS and macOS
+- The Redwax service at `passport-verify.passport-app.workers.dev` (verify, revoke, activity, approvals)
 - The `agent-passport-verify` npm package and the server it scaffolds
 
 ## What to expect
@@ -22,7 +22,7 @@ Include what you found, the steps to reproduce it, and what an attacker could do
 
 ## Please don't
 
-- Access, change or delete data that isn't yours, or revoke passports that aren't yours.
+- Access, change or delete data that isn't yours, or revoke seals that aren't yours.
 - Run denial-of-service or load tests against the service.
 - Use social engineering or physical attacks.
 
